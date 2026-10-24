@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Approval Gate Finally Has a Place to Live: AgentCore Lifecycle Hooks"
-date: 2026-10-24
+date: 2026-10-20
 categories: [AI, Architecture]
 tags: [AI Agents, AgentCore, Agent Harness, Human in the Loop, AI Governance, Amazon Bedrock, Platform Engineering, Lifecycle Hooks]
 description: "For months this series has said the approval gate for consequential agent actions must live outside the agent's reach, and that it was still yours to build. AgentCore harness lifecycle hooks are the first managed place to put it. What a hook can enforce, what it can't, and the two mistakes everyone will make with it."
