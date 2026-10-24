@@ -1,0 +1,41 @@
+<svg class="fig-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 312" width="800" height="312" role="img" aria-labelledby="hooks-controls-t hooks-controls-d" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="hooks-controls-t">Four controls a lifecycle hook can enforce, and where each one runs</title>
+  <desc id="hooks-controls-d">Consequential-action gate: before_tool_call, Lambda, deny and record a pending approval. Step budget: before_tool_call, Lambda, running count per session. Spend budget: before_invocation, Lambda, using token totals reported by the previous run. Argument check: before_tool_call, Lambda, amount, account, path or recipient. Audit trail: after_tool_call and after_invocation, SNS or EventBridge, logging rather than a control.</desc>
+  <rect width="800" height="312" fill="var(--fig-bg, #ffffff)"/>
+  <text x="24" y="28" font-size="17" font-weight="700" fill="var(--fig-ink, #1f2933)">Four controls, and where each one runs</text>
+  <text x="24" y="48" font-size="12.5" fill="var(--fig-muted, #5b6b7b)">Three are decisions a Lambda makes. The audit trail is a record, not a control.</text>
+  <text x="24" y="80" font-size="9" font-weight="700" fill="var(--fig-muted-2, #7a8896)" letter-spacing="0.7">CONTROL</text>
+  <text x="236" y="80" font-size="9" font-weight="700" fill="var(--fig-muted-2, #7a8896)" letter-spacing="0.7">CHECKPOINT</text>
+  <text x="446" y="80" font-size="9" font-weight="700" fill="var(--fig-muted-2, #7a8896)" letter-spacing="0.7">TARGET</text>
+  <text x="566" y="80" font-size="9" font-weight="700" fill="var(--fig-muted-2, #7a8896)" letter-spacing="0.7">DECIDES AGAINST</text>
+  <rect x="24" y="92" width="752" height="34" rx="8" fill="var(--fig-box, #ffffff)" stroke="var(--fig-rule-2, #cfd8e3)"/>
+  <text x="38" y="114" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)">Consequential-action gate</text>
+  <text x="236" y="114" font-size="9.5" fill="var(--fig-blue-ink, #17315e)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">before_tool_call</text>
+  <rect x="446" y="99" width="108" height="20" rx="10" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="500" y="113" font-size="9.5" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle">Lambda</text>
+  <text x="566" y="114" font-size="10.5" fill="var(--fig-muted, #5b6b7b)">deny, record a pending approval</text>
+  <rect x="24" y="134" width="752" height="34" rx="8" fill="var(--fig-box, #ffffff)" stroke="var(--fig-rule-2, #cfd8e3)"/>
+  <text x="38" y="156" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)">Step budget</text>
+  <text x="236" y="156" font-size="9.5" fill="var(--fig-blue-ink, #17315e)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">before_tool_call</text>
+  <rect x="446" y="141" width="108" height="20" rx="10" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="500" y="155" font-size="9.5" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle">Lambda</text>
+  <text x="566" y="156" font-size="10.5" fill="var(--fig-muted, #5b6b7b)">running count per session</text>
+  <rect x="24" y="176" width="752" height="34" rx="8" fill="var(--fig-box, #ffffff)" stroke="var(--fig-rule-2, #cfd8e3)"/>
+  <text x="38" y="198" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)">Spend budget</text>
+  <text x="236" y="198" font-size="9.5" fill="var(--fig-blue-ink, #17315e)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">before_invocation</text>
+  <rect x="446" y="183" width="108" height="20" rx="10" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="500" y="197" font-size="9.5" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle">Lambda</text>
+  <text x="566" y="198" font-size="10.5" fill="var(--fig-muted, #5b6b7b)">token totals from the last run</text>
+  <rect x="24" y="218" width="752" height="34" rx="8" fill="var(--fig-box, #ffffff)" stroke="var(--fig-rule-2, #cfd8e3)"/>
+  <text x="38" y="240" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)">Argument check</text>
+  <text x="236" y="240" font-size="9.5" fill="var(--fig-blue-ink, #17315e)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">before_tool_call</text>
+  <rect x="446" y="225" width="108" height="20" rx="10" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="500" y="239" font-size="9.5" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle">Lambda</text>
+  <text x="566" y="240" font-size="10.5" fill="var(--fig-muted, #5b6b7b)">amount, account, path, recipient</text>
+  <rect x="24" y="260" width="752" height="34" rx="8" fill="var(--fig-panel, #f8f9fa)" stroke="var(--fig-rule, #dde4ec)"/>
+  <text x="38" y="282" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)">Audit trail</text>
+  <text x="236" y="282" font-size="9.5" fill="var(--fig-blue-ink, #17315e)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">after_tool_call &#183; after_invocation</text>
+  <rect x="446" y="267" width="108" height="20" rx="10" fill="var(--fig-panel-3, #eef2f7)" stroke="var(--fig-rule-2, #cfd8e3)"/>
+  <text x="500" y="281" font-size="9.5" font-weight="700" fill="var(--fig-muted, #5b6b7b)" text-anchor="middle">SNS / EventBridge</text>
+  <text x="566" y="282" font-size="10.5" fill="var(--fig-amber-ink, #8a5a13)">logging, not a control</text>
+</svg>

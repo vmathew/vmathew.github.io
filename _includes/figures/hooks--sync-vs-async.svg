@@ -1,0 +1,31 @@
+<svg class="fig-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 312" width="800" height="312" role="img" aria-labelledby="hooks-wait-t hooks-wait-d" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="hooks-wait-t">Waiting for a human inside the hook versus approving from a queue</title>
+  <desc id="hooks-wait-d">Synchronous: the hook pages a person and holds the client stream open for up to 900 seconds; if the person is in a meeting the hook times out and the default failure mode denies; if the stream drops there is no record of the approval. Asynchronous: the hook denies and records a pending approval, returns at once, a person approves from a queue in their own time, the action runs from the approval record with the approver's identity, and the agent is re-invoked with the result if needed.</desc>
+  <rect width="800" height="312" fill="var(--fig-bg, #ffffff)"/>
+  <text x="24" y="28" font-size="17" font-weight="700" fill="var(--fig-ink, #1f2933)">Two ways to wait for a human</text>
+  <text x="24" y="48" font-size="12.5" fill="var(--fig-muted, #5b6b7b)">Waiting inside the hook is a demo. Waiting in a queue is an approval you can show an auditor.</text>
+  <rect x="24" y="70" width="368" height="226" rx="10" fill="var(--fig-red-bg, #fdeceb)" stroke="var(--fig-red-line, #eab5ae)"/>
+  <text x="44" y="94" font-size="9" font-weight="700" fill="var(--fig-red, #c0392b)" letter-spacing="0.7">SYNCHRONOUS &#183; THE HOOK WAITS</text>
+  <path d="M46 117 l8 8 M54 117 l-8 8" stroke="var(--fig-red, #c0392b)" stroke-width="2" stroke-linecap="round"/>
+  <text x="66" y="126" font-size="11" fill="var(--fig-red, #c0392b)">The hook pages a person, then waits</text>
+  <path d="M46 157 l8 8 M54 157 l-8 8" stroke="var(--fig-red, #c0392b)" stroke-width="2" stroke-linecap="round"/>
+  <text x="66" y="166" font-size="11" fill="var(--fig-red, #c0392b)">The client stream is held open, up to 900 s</text>
+  <path d="M46 197 l8 8 M54 197 l-8 8" stroke="var(--fig-red, #c0392b)" stroke-width="2" stroke-linecap="round"/>
+  <text x="66" y="206" font-size="11" fill="var(--fig-red, #c0392b)">Person in a meeting: timeout, so deny</text>
+  <path d="M46 237 l8 8 M54 237 l-8 8" stroke="var(--fig-red, #c0392b)" stroke-width="2" stroke-linecap="round"/>
+  <text x="66" y="246" font-size="11" fill="var(--fig-red, #c0392b)">Stream drops: no record of any approval</text>
+  <text x="44" y="282" font-size="11.5" font-weight="700" fill="var(--fig-red, #c0392b)">Like waiting at your manager&#8217;s desk.</text>
+  <rect x="408" y="70" width="368" height="226" rx="10" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)" stroke-width="2"/>
+  <text x="428" y="94" font-size="9" font-weight="700" fill="var(--fig-green, #0f6f4f)" letter-spacing="0.7">ASYNCHRONOUS &#183; THE QUEUE</text>
+  <text x="432" y="124" font-size="11" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">1</text>
+  <text x="448" y="124" font-size="11" fill="var(--fig-green, #0f6f4f)">Hook denies and records a pending approval</text>
+  <text x="432" y="154" font-size="11" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">2</text>
+  <text x="448" y="154" font-size="11" fill="var(--fig-green, #0f6f4f)">It returns at once; nothing is held open</text>
+  <text x="432" y="184" font-size="11" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">3</text>
+  <text x="448" y="184" font-size="11" fill="var(--fig-green, #0f6f4f)">A person approves from a queue, in their own time</text>
+  <text x="432" y="214" font-size="11" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">4</text>
+  <text x="448" y="214" font-size="11" fill="var(--fig-green, #0f6f4f)">The action runs from the record, with their name</text>
+  <text x="432" y="244" font-size="11" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">5</text>
+  <text x="448" y="244" font-size="11" fill="var(--fig-green, #0f6f4f)">The agent is re-invoked with the result</text>
+  <text x="428" y="282" font-size="11.5" font-weight="700" fill="var(--fig-green, #0f6f4f)">Like putting the form in their inbox.</text>
+</svg>

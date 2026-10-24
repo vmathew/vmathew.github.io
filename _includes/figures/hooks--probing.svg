@@ -1,0 +1,39 @@
+<svg class="fig-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-labelledby="hooks-probe-t hooks-probe-d" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="hooks-probe-t">A denied agent tries again, so the check must use state the model cannot change</title>
+  <desc id="hooks-probe-d">Left, a check on one call's arguments with a 1,000 dollar limit: a 1,200 dollar reimbursement is denied, then two 600 dollar reimbursements are each allowed, so 1,200 dollars is paid. Right, a check on the session's running total: the 1,200 dollar call is denied, the first 600 is allowed, and the second 600 is denied because the session total would reach 1,200.</desc>
+  <rect width="800" height="300" fill="var(--fig-bg, #ffffff)"/>
+  <text x="24" y="28" font-size="17" font-weight="700" fill="var(--fig-ink, #1f2933)">A deny doesn&#8217;t stop the agent. It tries again.</text>
+  <text x="24" y="48" font-size="12.5" fill="var(--fig-muted, #5b6b7b)">So the check has to be one the model can&#8217;t reason its way around.</text>
+  <rect x="24" y="70" width="368" height="214" rx="10" fill="var(--fig-red-bg, #fdeceb)" stroke="var(--fig-red-line, #eab5ae)"/>
+  <text x="44" y="92" font-size="9" font-weight="700" fill="var(--fig-red, #c0392b)" letter-spacing="0.7">CHECKS ONE CALL&#8217;S ARGUMENTS</text>
+  <text x="44" y="120" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">reimburse($1,200)</text>
+  <text x="44" y="136" font-size="9.5" fill="var(--fig-muted-2, #7a8896)">over the $1,000 limit</text>
+  <rect x="292" y="106" width="80" height="22" rx="11" fill="var(--fig-red-bg, #fdeceb)" stroke="var(--fig-red-line, #eab5ae)"/>
+  <text x="332" y="121" font-size="10.5" font-weight="700" fill="var(--fig-red, #c0392b)" text-anchor="middle">deny</text>
+  <text x="44" y="164" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">reimburse($600)</text>
+  <text x="44" y="180" font-size="9.5" fill="var(--fig-muted-2, #7a8896)">under the limit</text>
+  <rect x="292" y="150" width="80" height="22" rx="11" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="332" y="165" font-size="10.5" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle">allow</text>
+  <text x="44" y="208" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">reimburse($600)</text>
+  <text x="44" y="224" font-size="9.5" fill="var(--fig-muted-2, #7a8896)">under the limit</text>
+  <rect x="292" y="194" width="80" height="22" rx="11" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="332" y="209" font-size="10.5" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle">allow</text>
+  <line x1="44" y1="246" x2="372" y2="246" stroke="var(--fig-red-line, #eab5ae)"/>
+  <text x="44" y="270" font-size="11.5" font-weight="700" fill="var(--fig-red, #c0392b)">$1,200 paid out. Every call passed.</text>
+  <rect x="408" y="70" width="368" height="214" rx="10" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="428" y="92" font-size="9" font-weight="700" fill="var(--fig-green, #0f6f4f)" letter-spacing="0.7">CHECKS STATE THE MODEL CAN&#8217;T CHANGE</text>
+  <text x="428" y="120" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">reimburse($1,200)</text>
+  <text x="428" y="136" font-size="9.5" fill="var(--fig-muted-2, #7a8896)">over the session limit</text>
+  <rect x="676" y="106" width="80" height="22" rx="11" fill="var(--fig-red-bg, #fdeceb)" stroke="var(--fig-red-line, #eab5ae)"/>
+  <text x="716" y="121" font-size="10.5" font-weight="700" fill="var(--fig-red, #c0392b)" text-anchor="middle">deny</text>
+  <text x="428" y="164" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">reimburse($600)</text>
+  <text x="428" y="180" font-size="9.5" fill="var(--fig-muted-2, #7a8896)">session total: $600</text>
+  <rect x="676" y="150" width="80" height="22" rx="11" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="716" y="165" font-size="10.5" font-weight="700" fill="var(--fig-green, #0f6f4f)" text-anchor="middle">allow</text>
+  <text x="428" y="208" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">reimburse($600)</text>
+  <text x="428" y="224" font-size="9.5" fill="var(--fig-muted-2, #7a8896)">session total would be $1,200</text>
+  <rect x="676" y="194" width="80" height="22" rx="11" fill="var(--fig-red-bg, #fdeceb)" stroke="var(--fig-red-line, #eab5ae)"/>
+  <text x="716" y="209" font-size="10.5" font-weight="700" fill="var(--fig-red, #c0392b)" text-anchor="middle">deny</text>
+  <line x1="428" y1="246" x2="756" y2="246" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="428" y="270" font-size="11.5" font-weight="700" fill="var(--fig-green, #0f6f4f)">Limit held. The running total doesn&#8217;t reset.</text>
+</svg>

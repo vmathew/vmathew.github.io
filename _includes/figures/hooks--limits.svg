@@ -1,0 +1,40 @@
+<svg class="fig-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 344" width="800" height="344" role="img" aria-labelledby="hooks-limits-t hooks-limits-d" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="hooks-limits-t">What a lifecycle hook cannot do, and where that control lives instead</title>
+  <desc id="hooks-limits-d">Hooks exist only in the managed harness; elsewhere use your own loop or AgentCore Policy at the Gateway. A hook cannot modify a call; use the tool's own code or a Gateway interceptor. A hook sees at most 64 KiB of context; check the arguments going in. For inline tools, after_tool_call only proves a result arrived; make consequential tools Gateway targets the harness calls. The Gateway remains the only door, and the SCP makes it the only door.</desc>
+  <defs><marker id="hooks-limits-a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="var(--fig-muted, #5b6b7b)"/></marker></defs>
+  <rect width="800" height="344" fill="var(--fig-bg, #ffffff)"/>
+  <text x="24" y="28" font-size="17" font-weight="700" fill="var(--fig-ink, #1f2933)">What a hook can&#8217;t do, and where that control goes</text>
+  <text x="24" y="48" font-size="12.5" fill="var(--fig-muted, #5b6b7b)">Every limit points somewhere specific. None of them points at the prompt.</text>
+  <text x="24" y="80" font-size="9" font-weight="700" fill="var(--fig-red, #c0392b)" letter-spacing="0.7">THE HOOK CAN&#8217;T</text>
+  <text x="414" y="80" font-size="9" font-weight="700" fill="var(--fig-green, #0f6f4f)" letter-spacing="0.7">SO PUT IT HERE</text>
+  <rect x="24" y="90" width="350" height="46" rx="8" fill="var(--fig-red-bg, #fdeceb)" stroke="var(--fig-red-line, #eab5ae)"/>
+  <text x="40" y="110" font-size="11" font-weight="700" fill="var(--fig-red, #c0392b)">Exist outside the managed harness</text>
+  <text x="40" y="126" font-size="9.5" fill="var(--fig-red, #c0392b)">not in your own Strands or LangGraph loop</text>
+  <line x1="378" y1="113" x2="404" y2="113" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" marker-end="url(#hooks-limits-a)"/>
+  <rect x="410" y="90" width="366" height="46" rx="8" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="426" y="110" font-size="11" font-weight="700" fill="var(--fig-green, #0f6f4f)">Your own loop, or AgentCore Policy</text>
+  <text x="426" y="126" font-size="9.5" fill="var(--fig-green, #0f6f4f)">evaluated at the Gateway on every tool call</text>
+  <rect x="24" y="144" width="350" height="46" rx="8" fill="var(--fig-red-bg, #fdeceb)" stroke="var(--fig-red-line, #eab5ae)"/>
+  <text x="40" y="164" font-size="11" font-weight="700" fill="var(--fig-red, #c0392b)">Modify a call</text>
+  <text x="40" y="180" font-size="9.5" fill="var(--fig-red, #c0392b)">no rewriting, redirecting or adding parameters</text>
+  <line x1="378" y1="167" x2="404" y2="167" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" marker-end="url(#hooks-limits-a)"/>
+  <rect x="410" y="144" width="366" height="46" rx="8" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="426" y="164" font-size="11" font-weight="700" fill="var(--fig-green, #0f6f4f)">The tool&#8217;s own code, or a</text>
+  <text x="426" y="180" font-size="9.5" fill="var(--fig-green, #0f6f4f)">Gateway interceptor</text>
+  <rect x="24" y="198" width="350" height="46" rx="8" fill="var(--fig-red-bg, #fdeceb)" stroke="var(--fig-red-line, #eab5ae)"/>
+  <text x="40" y="218" font-size="11" font-weight="700" fill="var(--fig-red, #c0392b)">See more than 64 KiB of context</text>
+  <text x="40" y="234" font-size="9.5" fill="var(--fig-red, #c0392b)">larger fields arrive truncated, with a preview</text>
+  <line x1="378" y1="221" x2="404" y2="221" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" marker-end="url(#hooks-limits-a)"/>
+  <rect x="410" y="198" width="366" height="46" rx="8" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="426" y="218" font-size="11" font-weight="700" fill="var(--fig-green, #0f6f4f)">Checks on the arguments going in</text>
+  <text x="426" y="234" font-size="9.5" fill="var(--fig-green, #0f6f4f)">not on the results coming out</text>
+  <rect x="24" y="252" width="350" height="46" rx="8" fill="var(--fig-red-bg, #fdeceb)" stroke="var(--fig-red-line, #eab5ae)"/>
+  <text x="40" y="272" font-size="11" font-weight="700" fill="var(--fig-red, #c0392b)">Prove an inline tool really acted</text>
+  <text x="40" y="288" font-size="9.5" fill="var(--fig-red, #c0392b)">after_tool_call only shows a result arrived</text>
+  <line x1="378" y1="275" x2="404" y2="275" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" marker-end="url(#hooks-limits-a)"/>
+  <rect x="410" y="252" width="366" height="46" rx="8" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="426" y="272" font-size="11" font-weight="700" fill="var(--fig-green, #0f6f4f)">Make the consequential tool a Gateway</text>
+  <text x="426" y="288" font-size="9.5" fill="var(--fig-green, #0f6f4f)">target that the harness itself calls</text>
+  <rect x="24" y="306" width="752" height="28" rx="8" fill="var(--fig-panel, #f8f9fa)" stroke="var(--fig-rule, #dde4ec)"/>
+  <text x="400" y="324" font-size="10.5" fill="var(--fig-muted, #5b6b7b)" text-anchor="middle">The outer wall doesn&#8217;t change: the Gateway is the only door, and the SCP is what makes it the only door.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg class="fig-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 364" width="800" height="364" role="img" aria-labelledby="hooks-loop-t hooks-loop-d" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="hooks-loop-t">Four lifecycle hook checkpoints in the AgentCore harness agent loop</title>
+  <desc id="hooks-loop-d">A request enters, passes checkpoint 1 before the invocation, then the agent loop repeats: the model picks a tool, checkpoint 2 before the tool call, the tool runs, checkpoint 3 after the tool call. When done, checkpoint 4 after the invocation, then the response. A Lambda hook can return allow or deny; SNS and EventBridge hooks can only report.</desc>
+  <defs><marker id="hooks-loop-a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="var(--fig-muted, #5b6b7b)"/></marker></defs>
+  <rect width="800" height="364" fill="var(--fig-bg, #ffffff)"/>
+  <text x="24" y="28" font-size="17" font-weight="700" fill="var(--fig-ink, #1f2933)">Four checkpoints in the agent loop</text>
+  <text x="24" y="48" font-size="12.5" fill="var(--fig-muted, #5b6b7b)">At each one the harness can ask something outside the loop whether to carry on.</text>
+  <rect x="24" y="102" width="90" height="52" rx="10" fill="var(--fig-box, #ffffff)" stroke="var(--fig-rule-2, #cfd8e3)"/>
+  <text x="69" y="133" font-size="12" font-weight="700" fill="var(--fig-ink, #1f2933)" text-anchor="middle">Request</text>
+  <line x1="114" y1="128" x2="147" y2="128" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" marker-end="url(#hooks-loop-a)"/>
+  <circle cx="166" cy="128" r="15" fill="var(--fig-blue-bg, #e7edfd)" stroke="var(--fig-blue, #2563eb)" stroke-width="1.8"/>
+  <text x="166" y="133" font-size="13" font-weight="700" fill="var(--fig-blue, #2563eb)" text-anchor="middle">1</text>
+  <line x1="181" y1="128" x2="206" y2="128" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" marker-end="url(#hooks-loop-a)"/>
+  <rect x="212" y="74" width="378" height="150" rx="12" fill="var(--fig-panel, #f8f9fa)" stroke="var(--fig-rule, #dde4ec)"/>
+  <text x="228" y="94" font-size="9" font-weight="700" fill="var(--fig-muted-2, #7a8896)" letter-spacing="0.7">THE AGENT LOOP</text>
+  <rect x="230" y="108" width="124" height="46" rx="8" fill="var(--fig-box, #ffffff)" stroke="var(--fig-rule-2, #cfd8e3)"/>
+  <text x="292" y="128" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)" text-anchor="middle">Model picks</text>
+  <text x="292" y="143" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)" text-anchor="middle">a tool</text>
+  <line x1="354" y1="131" x2="363" y2="131" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" marker-end="url(#hooks-loop-a)"/>
+  <circle cx="382" cy="131" r="15" fill="var(--fig-blue-bg, #e7edfd)" stroke="var(--fig-blue, #2563eb)" stroke-width="1.8"/>
+  <text x="382" y="136" font-size="13" font-weight="700" fill="var(--fig-blue, #2563eb)" text-anchor="middle">2</text>
+  <line x1="397" y1="131" x2="410" y2="131" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" marker-end="url(#hooks-loop-a)"/>
+  <rect x="414" y="108" width="96" height="46" rx="8" fill="var(--fig-box, #ffffff)" stroke="var(--fig-rule-2, #cfd8e3)"/>
+  <text x="462" y="135" font-size="11" font-weight="700" fill="var(--fig-ink, #1f2933)" text-anchor="middle">Tool runs</text>
+  <line x1="510" y1="131" x2="519" y2="131" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" marker-end="url(#hooks-loop-a)"/>
+  <circle cx="538" cy="131" r="15" fill="var(--fig-blue-bg, #e7edfd)" stroke="var(--fig-blue, #2563eb)" stroke-width="1.8"/>
+  <text x="538" y="136" font-size="13" font-weight="700" fill="var(--fig-blue, #2563eb)" text-anchor="middle">3</text>
+  <path d="M538 146 V190 H292 V160" fill="none" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#hooks-loop-a)"/>
+  <text x="415" y="208" font-size="10" fill="var(--fig-muted-2, #7a8896)" text-anchor="middle">repeat until the task is done</text>
+  <line x1="590" y1="128" x2="617" y2="128" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" marker-end="url(#hooks-loop-a)"/>
+  <circle cx="636" cy="128" r="15" fill="var(--fig-blue-bg, #e7edfd)" stroke="var(--fig-blue, #2563eb)" stroke-width="1.8"/>
+  <text x="636" y="133" font-size="13" font-weight="700" fill="var(--fig-blue, #2563eb)" text-anchor="middle">4</text>
+  <line x1="651" y1="128" x2="682" y2="128" stroke="var(--fig-muted, #5b6b7b)" stroke-width="1.6" marker-end="url(#hooks-loop-a)"/>
+  <rect x="686" y="102" width="90" height="52" rx="10" fill="var(--fig-box, #ffffff)" stroke="var(--fig-rule-2, #cfd8e3)"/>
+  <text x="731" y="133" font-size="12" font-weight="700" fill="var(--fig-ink, #1f2933)" text-anchor="middle">Response</text>
+  <text x="32" y="264" font-size="11" font-weight="700" fill="var(--fig-blue, #2563eb)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">1</text>
+  <text x="50" y="264" font-size="10.5" font-weight="700" fill="var(--fig-blue-ink, #17315e)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">before_invocation</text>
+  <text x="186" y="264" font-size="10.5" fill="var(--fig-muted, #5b6b7b)">deny stops the task before it starts</text>
+  <text x="32" y="288" font-size="11" font-weight="700" fill="var(--fig-blue, #2563eb)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">2</text>
+  <text x="50" y="288" font-size="10.5" font-weight="700" fill="var(--fig-blue-ink, #17315e)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">before_tool_call</text>
+  <text x="186" y="288" font-size="10.5" fill="var(--fig-muted, #5b6b7b)">deny skips this call; the loop carries on</text>
+  <text x="32" y="312" font-size="11" font-weight="700" fill="var(--fig-blue, #2563eb)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">3</text>
+  <text x="50" y="312" font-size="10.5" font-weight="700" fill="var(--fig-blue-ink, #17315e)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">after_tool_call</text>
+  <text x="186" y="312" font-size="10.5" fill="var(--fig-muted, #5b6b7b)">deny keeps the result, then stops the task</text>
+  <text x="32" y="336" font-size="11" font-weight="700" fill="var(--fig-blue, #2563eb)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">4</text>
+  <text x="50" y="336" font-size="10.5" font-weight="700" fill="var(--fig-blue-ink, #17315e)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">after_invocation</text>
+  <text x="186" y="336" font-size="10.5" fill="var(--fig-muted, #5b6b7b)">reports only; the answer has already gone</text>
+  <rect x="500" y="244" width="276" height="48" rx="10" fill="var(--fig-green-bg, #e3f5ec)" stroke="var(--fig-green-line, #9fd8bf)"/>
+  <text x="516" y="264" font-size="9" font-weight="700" fill="var(--fig-green, #0f6f4f)" letter-spacing="0.7">LAMBDA HOOK</text>
+  <text x="516" y="282" font-size="11" fill="var(--fig-green, #0f6f4f)">A guard: returns allow or deny</text>
+  <rect x="500" y="302" width="276" height="48" rx="10" fill="var(--fig-panel, #f8f9fa)" stroke="var(--fig-rule-2, #cfd8e3)"/>
+  <text x="516" y="322" font-size="9" font-weight="700" fill="var(--fig-muted, #5b6b7b)" letter-spacing="0.7">SNS / EVENTBRIDGE HOOK</text>
+  <text x="516" y="340" font-size="11" fill="var(--fig-muted, #5b6b7b)">A camera: records, can&#8217;t stop anything</text>
+</svg>
